@@ -1,680 +1,199 @@
-
-/* if you are using any Google fonts change the font names below to your fonts. 
-Any spaces in your font name should be replaced with a +. 
-Fonts are separated by a & */
-@import url('https://fonts.googleapis.com/css2?family=IM+Fell+French+Canon&family=Lato:ital,wght@0,400;0,700;1,400&display=swap');
-
-:root {
-  /* change the values below to your colors from your palette */
-  --primary-color: #7a3127   ;
-  --secondary-color: #bd6335 ;
-  --accent1-color: #d18a3d;
-  --accent2-color: #f6b877;
-
-  /* change the values below to your chosen font(s) */
-  --heading-font: "Garamond" serif;
-  --paragraph-font: "Garamond" serif;
-
-  /* these colors below should be chosen from among your palette colors above */
-  --headline-color-on-white: black;  /* headlines on a white background */ 
-  --headline-color-on-color: #7a3127; /* headlines on a colored background */ 
-  --paragraph-color-on-white: black; /* paragraph text on a white background */ 
-  --paragraph-color-on-color: #d18a3d; /* paragraph text on a colored background */ 
-  --paragraph-background-color: #f6b877  ;
-  --nav-link-color: #bd6335;
-  --nav-background-color: #d18a3d;
-  --nav-hover-link-color: white;
-  --nav-hover-background-color: #7a3127;
-}
-
-
-/*  Look around below...but DON'T CHANGE ANYTHING! */
-
 body {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 0;
-  font-size: 22px;
-  text-align: center;
-  font-family: "garamond", Times New Roman, serif;
-}
-
-img {
-  display: block;
-  margin: 0 auto;
-  max-width: 300px;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: "garamond", Times New Roman, serif;
-  color: var(--headline-color-on-white);
-}
-
-h2 {
-  text-align: center;
-  margin: 0;
-}
-
-hr {
-  height: 3px;
-  margin: 35px 0;
-  background: var(--accent1-color);
+    margin: 0;
+    font-family: Garamond, "Times New Roman", serif;
+    background-color: #fbf6eb;
+    color: #382720;
 }
 
 header {
-  padding: 1em;
-  text-align: center;
-  color: var(--headline-color-on-color);
-  background-color: var(--paragraph-background-color);
-}
-
-/* Color table */
-
-.colors {
-  width: 100%;
-  min-width: 350px;
-  margin: 30px auto;
-  text-align: center;
-}
-
-.colors th {
-  background-color: #999;
-}
-
-.colors td {
-  width: 25%;
-  height: 3em;
-}
-
-.primary {
-  background-color: var(--primary-color);
-}
-
-.secondary {
-  background-color: var(--secondary-color);
-}
-
-.accent1 {
-  background-color: var(--accent1-color);
-}
-
-.accent2 {
-  background-color: var(--accent2-color);
-}
-
-p.colored {
-  background-color: var(--paragraph-background-color);
-  color: var(--paragraph-color-on-color);
-}
-
-p {
-  font-family: var(--paragraph-font);
-  color: var(--paragraph-color-on-white);
-  padding: 1em;
-}
-
-/* Navigation */
-
-nav {
-  background-color: var(--nav-background-color);
-  line-height: 3em;
-  text-align: center;
-  font-size: 1.2em;
-  list-style-type: none;
-  display: flex;
-  justify-content: space-around;
-}
-
-nav a {
-  padding: 10px;
-  min-width: 120px;
-  text-align: center;
-  color: #f6b877;
-  text-decoration: none;
-}
-
-nav a:link,
-nav a:visited {
-  color: var(--nav-link-color);
-}
-
-nav a:hover {
-  color: #7a3127;
-  background-color: #f6b877;
-}
-
-/* Sitemap */
-
-.sitemap {
-  display: grid;
-  justify-content: center;
-  grid-template-columns: repeat(6, 15%);
-  grid-template-rows: 3em 1.5em 1.5em 3em;
-  grid-template-areas:
-    ". . home home . ."
-    ". . . top . ."
-    ". left left right right ."
-    "page2 page2 . . page3 page3";
-}
-
-.sitemap > div {
-  text-align: center;
-}
-
-.sm-home {
-  grid-area: home;
-  background-color: #ccc;
-  line-height: 3em;
-}
-
-.sm-page2 {
-  grid-area: page2;
-  background-color: #ccc;
-  line-height: 3em;
-}
-
-.sm-page3 {
-  grid-area: page3;
-  background-color: #ccc;
-  line-height: 3em;
-}
-
-.top {
-  grid-area: top;
-  border-left: 1px solid;
-}
-
-.left {
-  grid-area: left;
-  border-top: 1px solid;
-  border-left: 1px solid;
-}
-
-.right {
-  grid-area: right;
-  border-top: 1px solid;
-  border-right: 1px solid;
-}
-
-/* Logo and icons */
-
-.icon {
-  width: 80px;
-  height: auto;
-  display: block;
-  margin: 10px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    background-color: #561c20;
+    padding: 15px 30px;
 }
 
 .logo {
-  width: 80px;
+    font-size: 32px;
+    text-decoration: none;
+    color: #efd092;
 }
 
-#logo_link {
-  padding-top: 5px;
-  justify-self: center;
-  align-self: center;
+nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
 }
 
-/* General layout */
-
-.max-width {
-  max-width: 1600px;
+nav a {
+    padding: 12px;
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
 }
 
-#content {
-  margin: 0 auto;
+nav a:hover, .current {
+    background-color: #efd092;
+    color: #561c20;
 }
 
-/* Header */
-
-.header {
-  background-color: var(--nav-background-color);
-  display: grid;
-  grid-template-columns: 150px auto;
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 0 20px;
 }
 
-/* Hero section */
-
-#hero {
-  display: grid;
-  grid-template-columns: 1fr 3fr 1fr;
-  margin-top: 0;
+p, a {
+    font-size: 18px;
+    line-height: 1.5;
 }
 
-#hero-box {
-  grid-column: 1/4;
-  grid-row: 1/3;
-  z-index: 0;
+h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
 }
 
-#hero-image {
-  width: 100%;
-  max-width: none;
+h2 {
+    font-size: 30px;
+    margin: 0;
 }
 
-#hero-msg {
-  grid-column: 2/3;
-  grid-row: 1/2;
-  margin-top: 100px;
-  z-index: 1;
+h2, h3, main a, .page-title {
+    color: #682324;
 }
 
-#hero-msg h1,
-#hero-msg h4 {
-  text-align: center;
+img {
+    max-width: 100%;
+    height: auto;
+    justify-self: center;
 }
 
-.home-title {
-  color: #f6b877;
-  text-align: center;
-  font-family: "garamond", Times New Roman, serif;
-  font-size: 2em;
-  margin-top: 10px;
+/* Home page */
+.hero, .child-row, .archive-grid, .timeline-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 24px;
 }
 
-.button-box {
-  text-align: center;
+.hero, .timeline {
+    padding: 30px;
+    background-color: #561c20;
+    color: white;
 }
 
-/* Main grid */
+.hero .intro, .timeline h3 {
+    color: #efd092;
+}
 
-main section {
-  text-align: center;
+.read-more {
+    display: inline-block;
+    background-color: #efd092;
+    color: #561c20;
+    padding: 10px 14px;
+    margin: 5px 5px 0 0;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    background-color: white;
+}
+
+.heading, .page-title, .archive {
+    text-align: center;
+    padding: 25px;
 }
 
 .home-grid {
-  display: grid;
-  grid-template-columns: repeat(10, 1fr);
-  grid-template-rows: repeat(9, 100px);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
 }
 
-/* Trinity Origin card */
-
-.trinity-origin {
-  color: #7a3127;
-  background-color: #f6b877;
-  text-decoration: none;
-  grid-column: 2/4;
-  grid-row: 2/3;
+.home-grid h2 {
+    font-size: 24px;
+    margin-top: 18px;
 }
 
-.trinity-origin:hover {
-  color: #f6b877;
-  background-color: #7a3127;
+.home-grid div {
+    min-height: 200px;
+    background-size: cover;
+    background-position: center;
 }
 
-/* Latter-day Saint Godhead card */
-
-.latter-day-saint-godhead {
-  color: #7a3127;
-  background-color: #f6b877;
-  text-decoration: none;
-  grid-column: 5/7;
-  grid-row: 2/3;
+.trinity {
+    background-image: url("../images/The_Trinity_by_Taddeo_Crivelli,_c_1460-70.jpg");
 }
 
-.latter-day-saint-godhead:hover {
-  color: #f6b877;
-  background-color: #7a3127;
+.home-grid .lds {
+    background-image: url("../images/window.jpg");
+    background-position: top;
 }
 
-/* Biblical Evidence card */
-
-.biblical-evidence {
-  color: #7a3127;
-  background-color: #f6b877;
-  text-decoration: none;
-  grid-column: 8/10;
-  grid-row: 2/3;
+.bible {
+    background-image: url("../images/gospels.jpg");
 }
 
-.biblical-evidence:hover {
-  color: #f6b877;
-  background-color: #7a3127;
+/* History and scripture */
+.child-row, .takeaway {
+    background-color: #f6edda;
+    border: 1px solid #c9a66a;
+    margin: 32px 0;
+    padding: 25px;
 }
 
-/* Card styling */
-
-.trinity-origin,
-.latter-day-saint-godhead,
-.biblical-evidence {
-  font-size: 18px;
-  margin: 0;
-  border-radius: 5px;
+.child-row img, .archive-grid img {
+    width: 285px;
 }
 
-.card-img {
-  border: 10px solid #f6b877;
+.timeline, .takeaway {
+    text-align: center;
 }
 
-main section img {
-  box-sizing: border-box;
+.timeline h2 {
+    color: white;
 }
 
-/* Background and cathedral */
-
-#background {
-  height: 725px;
-  background-color: #7a3127;
-  grid-column: 1/11;
-  grid-row: 4/9;
-  z-index: 0;
+.timeline h3 {
+    font-size: 26px;
 }
-
-.card-img,
-.cathedral {
-  width: 100%;
-}
-
-.cathedral {
-  grid-column: 2/7;
-  grid-row: 5/8;
-  max-width: none;
-  height: 100%;
-  object-fit: cover;
-  z-index: 1;
-}
-
-/* Message section */
-
-.msg {
-  color: #7a3127;
-  background-color: #f6b877;
-  grid-column: 6/10;
-  grid-row: 6/7;
-  z-index: 2;
-}
-
-.msg h2 {
-  color: #7a3127;
-}
-
-.msg p {
-  color: #7a3127;
-  padding-bottom: 15px;
-}
-
-/* General headings */
-
-h4 {
-  color: #7a3127;
-}
-
-/* Footer */
 
 footer {
-  background-color: #7a3127;
-  color: #f6b877;
-  padding: 25px;
-  margin-top: 200px;
+    background-color: #561c20;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
 
-footer a {
-  color: #f6b877;
-  text-decoration: none;
+footer nav {
+    max-width: 720px;
+    margin: 0 auto;
 }
 
-footer a:hover {
-  color: #7a3127;
-  text-decoration: underline;
+.credits a, .credits h3 {
+    color: #efd092;
 }
 
-footer p {
-  color: #f6b877;
-  font-size: 1.2em;
+.credits p, .credits a {
+    font-size: 16px;
+    margin: 5px;
 }
 
-/* FIX CARD IMAGES */
-
-.trinity,
-.lds,
-.bible {
-  width: 100%;
-  max-width: 100%;
-  height: 110px;
-  object-fit: cover;
-  display: block;
-  margin: 0 auto;
-}
-
-/* FIX THE THREE CARDS */
-
-.trinity-origin,
-.latter-day-saint-godhead,
-.biblical-evidence {
-  min-width: 0;
-  padding: 5px;
-  margin: 0;
-  box-sizing: border-box;
-}
-
-/* FIX CARD ICONS */
-
-.icon {
-  width: 60px;
-  height: auto;
-  margin: 10px auto;
-}
-
-/* FIX BACKGROUND */
-
-#background {
-  grid-column: 1/11;
-  grid-row: 4/9;
-  height: 725px;
-  background-color: #7a3127;
-  z-index: 0;
-}
-
-/* FIX CATHEDRAL IMAGE */
-
-.cathedral {
-  grid-column: 2/7;
-  grid-row: 5/8;
-  width: 100%;
-  max-width: 100%;
-  height: 250px;
-  object-fit: cover;
-  z-index: 1;
-}
-
-/* FIX MESSAGE BOX */
-
-.msg {
-  grid-column: 6/10;
-  grid-row: 6/7;
-  background-color: #f6b877;
-  color: #7a3127;
-  padding: 15px;
-  box-sizing: border-box;
-  min-height: 130px;
-  height: auto;
-  z-index: 2;
-}
-
-.msg h2 {
-  color: #7a3127;
-  font-size: 22px;
-}
-
-.msg p {
-  color: #7a3127;
-  font-size: 16px;
-}
-
-/* FIX HERO IMAGE */
-
-#hero-image {
-  width: 100%;
-  max-width: none;
-}
-
-/* Final website layout and child pages */
-.website {
-  max-width: 1100px;
-  font-size: 18px;
-  font-family: Garamond, "Times New Roman", serif;
-}
-.website p {
-  font-family: Garamond, "Times New Roman", serif;
-  padding: 0;
-  line-height: 1.5;
-}
-.website header {
-  display: grid;
-  grid-template-columns: 100px 1fr;
-  align-items: center;
-  background-color: #7a3127;
-  padding: 15px;
-}
-.website nav {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  background-color: #7a3127;
-  font-size: 18px;
-  line-height: 1.5;
-}
-.website nav a:link, .website nav a:visited {
-  color: #f6b877;
-  min-width: 0;
-}
-.website nav a:hover {
-  color: #7a3127;
-  background-color: #f6b877;
-}
-.website #hero {
-  background-color: #7a3127;
-  grid-template-rows: 320px;
-}
-.website #hero-box {
-  grid-row: 1;
-}
-.website #hero-image {
-  height: 320px;
-  object-fit: contain;
-}
-.website #hero-msg {
-  grid-row: 1;
-  margin-top: 0;
-  align-self: end;
-  background-color: #7a3127;
-  padding: 12px;
-}
-.website #hero-msg h1, .website #hero-msg h4 {
-  color: #f6b877;
-  margin: 5px;
-}
-.website #hero-msg h4 {
-  font-weight: normal;
-}
-.read-more {
-  display: inline-block;
-  padding: 8px 12px;
-  margin: 4px;
-  background-color: #f6b877;
-  color: #7a3127;
-  text-decoration: none;
-  border: 1px solid #7a3127;
-}
-.read-more:hover {
-  background-color: #7a3127;
-  color: #f6b877;
-}
-.website .home-grid {
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-rows: auto auto;
-  gap: 20px;
-  padding: 25px;
-}
-.website .trinity-origin, .website .latter-day-saint-godhead, .website .biblical-evidence {
-  grid-column: auto;
-  grid-row: 1;
-  padding: 15px;
-  background-color: #f6b877;
-  color: #7a3127;
-}
-.website .home-grid h2 {
-  font-size: 23px;
-  color: #7a3127;
-}
-.website .home-grid a {
-  color: #7a3127;
-}
-.website .home-grid a:hover {
-  color: black;
-}
-.website .trinity, .website .lds, .website .bible {
-  height: 150px;
-}
-.website #background {
-  display: none;
-}
-.website img.cathedral {
-  grid-column: 1;
-  grid-row: 2;
-  height: auto;
-  align-self: center;
-}
-.website .msg {
-  grid-column: 2 / 4;
-  grid-row: 2;
-  height: auto;
-  padding: 20px;
-}
-.website footer {
-  margin-top: 25px;
-  padding: 15px;
-}
-.website footer p {
-  color: #f6b877;
-  font-size: 18px;
-}
-.child-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 25px;
-  padding: 25px;
-}
-.page-title, .takeaway {
-  grid-column: 1 / 3;
-  padding: 20px;
-  background-color: #f6b877;
-}
-.page-title h1, .takeaway h2, .child-text h2 {
-  color: #7a3127;
-}
-.child-image {
-  width: 100%;
-  max-width: 400px;
-  height: auto;
-}
-.child-grid .child-text {
-  text-align: left;
-  padding: 10px;
-}
-.child-text h2 {
-  text-align: left;
-}
-.child-text a {
-  color: #7a3127;
-}
 @media screen and (max-width: 700px) {
-  .website header, .website .home-grid, .child-grid {
-    grid-template-columns: 1fr;
-  }
-  .website .home-grid {
-    grid-template-rows: auto;
-  }
-  .website .trinity-origin, .website .latter-day-saint-godhead, .website .biblical-evidence,
-  .website img.cathedral, .website .msg, .page-title, .takeaway {
-    grid-column: 1;
-    grid-row: auto;
-  }
-  .website nav {
-    grid-template-columns: 1fr;
-  }
-  .website #hero-msg {
-    grid-column: 1 / 4;
-  }
+    header, nav, .hero, .home-grid, .child-row, .timeline-grid, .archive-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        text-align: center;
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .hero, .child-row, .page-title, .archive, .takeaway {
+        padding: 18px;
+    }
 }
